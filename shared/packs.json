@@ -1,0 +1,971 @@
+[
+  {
+    "id": "farm-animal",
+    "name": "Farm Animal",
+    "cost": 0,
+    "category": "free",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "chick",
+        "rate": 25
+      },
+      {
+        "mukeId": "duck",
+        "rate": 25
+      },
+      {
+        "mukeId": "cow",
+        "rate": 25
+      },
+      {
+        "mukeId": "pig",
+        "rate": 25
+      }
+    ]
+  },
+  {
+    "id": "pet",
+    "name": "Pet",
+    "cost": 0,
+    "category": "free",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "dog",
+        "rate": 33.33333333
+      },
+      {
+        "mukeId": "cat",
+        "rate": 33.33333333
+      },
+      {
+        "mukeId": "hamster",
+        "rate": 33.333333339999996
+      }
+    ]
+  },
+  {
+    "id": "forest-animal",
+    "name": "Forest Animal",
+    "cost": 0,
+    "category": "free",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "bear",
+        "rate": 33.33333333
+      },
+      {
+        "mukeId": "owl",
+        "rate": 33.33333333
+      },
+      {
+        "mukeId": "frog",
+        "rate": 33.333333339999996
+      }
+    ]
+  },
+  {
+    "id": "tropical-animal",
+    "name": "Tropical Animal",
+    "cost": 0,
+    "category": "free",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "parrot",
+        "rate": 50
+      },
+      {
+        "mukeId": "monkey",
+        "rate": 50
+      }
+    ]
+  },
+  {
+    "id": "arctic-animal",
+    "name": "Arctic Animal",
+    "cost": 0,
+    "category": "free",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "seal",
+        "rate": 50
+      },
+      {
+        "mukeId": "penguin",
+        "rate": 50
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "name": "Space",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "planet",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "moon",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "star",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "comet",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "rocket",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "satellite",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "alien",
+        "rate": 7
+      },
+      {
+        "mukeId": "ufo",
+        "rate": 7
+      },
+      {
+        "mukeId": "mars",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "neptune",
+        "rate": 9.9375
+      },
+      {
+        "mukeId": "space-cat",
+        "rate": 3
+      },
+      {
+        "mukeId": "space-dog",
+        "rate": 3
+      },
+      {
+        "mukeId": "astronaut",
+        "rate": 0.45
+      },
+      {
+        "mukeId": "blue-astronaut",
+        "rate": 0.025
+      },
+      {
+        "mukeId": "red-astronaut",
+        "rate": 0.024999999999991473
+      }
+    ]
+  },
+  {
+    "id": "medieval",
+    "name": "Medieval",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "slime",
+        "rate": 15.8
+      },
+      {
+        "mukeId": "mushroom",
+        "rate": 15.8
+      },
+      {
+        "mukeId": "knight",
+        "rate": 15.8
+      },
+      {
+        "mukeId": "wizard",
+        "rate": 15.8
+      },
+      {
+        "mukeId": "jester",
+        "rate": 15.8
+      },
+      {
+        "mukeId": "elf",
+        "rate": 7
+      },
+      {
+        "mukeId": "dragon",
+        "rate": 7
+      },
+      {
+        "mukeId": "unicorn",
+        "rate": 3
+      },
+      {
+        "mukeId": "queen",
+        "rate": 3
+      },
+      {
+        "mukeId": "king",
+        "rate": 1
+      }
+    ]
+  },
+  {
+    "id": "wonderland",
+    "name": "Wonderland",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "rabbit",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "teacup",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "card",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "rose",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "clock",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "hat",
+        "rate": 13.28333333
+      },
+      {
+        "mukeId": "cheshire-cat",
+        "rate": 7
+      },
+      {
+        "mukeId": "duchess",
+        "rate": 7
+      },
+      {
+        "mukeId": "mad-hatter",
+        "rate": 3
+      },
+      {
+        "mukeId": "queen-of-hearts",
+        "rate": 3
+      },
+      {
+        "mukeId": "king-of-hearts",
+        "rate": 0.3000000199999988
+      }
+    ]
+  },
+  {
+    "id": "bot",
+    "name": "Bot",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "tiny-bot",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "gear-bot",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "bolt-bot",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "screen-bot",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "wheel-bot",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "laser-bot",
+        "rate": 7
+      },
+      {
+        "mukeId": "power-bot",
+        "rate": 3
+      },
+      {
+        "mukeId": "mega-bot",
+        "rate": 0.29999999999999716
+      }
+    ]
+  },
+  {
+    "id": "safari",
+    "name": "Safari",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "zebra",
+        "rate": 7
+      },
+      {
+        "mukeId": "giraffe",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "hippo",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "rhino",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "meerkat",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "ostrich",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "elephant",
+        "rate": 7
+      },
+      {
+        "mukeId": "cheetah",
+        "rate": 3
+      },
+      {
+        "mukeId": "panda",
+        "rate": 13.74666667
+      },
+      {
+        "mukeId": "lion",
+        "rate": 0.5
+      },
+      {
+        "mukeId": "rainbow-panda",
+        "rate": 0.019999980000008577
+      }
+    ]
+  },
+  {
+    "id": "aquatic",
+    "name": "Aquatic",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "crab",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "fish",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "squid",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "jellyfish",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "octopus",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "clownfish",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "dolphin",
+        "rate": 7
+      },
+      {
+        "mukeId": "whale",
+        "rate": 7
+      },
+      {
+        "mukeId": "narwhal",
+        "rate": 3
+      },
+      {
+        "mukeId": "pufferfish",
+        "rate": 11.75714286
+      },
+      {
+        "mukeId": "baby-shark",
+        "rate": 0.35
+      },
+      {
+        "mukeId": "megalodon",
+        "rate": 0.34999998000000687
+      }
+    ]
+  },
+  {
+    "id": "breakfast",
+    "name": "Breakfast",
+    "cost": 20,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "toast",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "waffle",
+        "rate": 7
+      },
+      {
+        "mukeId": "egg",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "bacon",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "pancake",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "cereal",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "milk",
+        "rate": 11.85714286
+      },
+      {
+        "mukeId": "muffin",
+        "rate": 7
+      },
+      {
+        "mukeId": "coffee",
+        "rate": 3
+      },
+      {
+        "mukeId": "donut",
+        "rate": 11.857142840000009
+      }
+    ]
+  },
+  {
+    "id": "outback",
+    "name": "Outback",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "kangaroo",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "koala",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "emu",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "wombat",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "dingo",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "crocodile",
+        "rate": 7
+      },
+      {
+        "mukeId": "platypus",
+        "rate": 14.93333333
+      },
+      {
+        "mukeId": "echidna",
+        "rate": 3
+      },
+      {
+        "mukeId": "sugar-glider",
+        "rate": 0.37
+      },
+      {
+        "mukeId": "teal-platypus",
+        "rate": 0.03000002000000279
+      }
+    ]
+  },
+  {
+    "id": "pirate",
+    "name": "Pirate",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "sailor",
+        "rate": 16.534
+      },
+      {
+        "mukeId": "treasure",
+        "rate": 16.534
+      },
+      {
+        "mukeId": "pirate-hat",
+        "rate": 16.534
+      },
+      {
+        "mukeId": "map",
+        "rate": 16.534
+      },
+      {
+        "mukeId": "cannon",
+        "rate": 16.534
+      },
+      {
+        "mukeId": "pirate-parrot",
+        "rate": 7
+      },
+      {
+        "mukeId": "ship",
+        "rate": 7
+      },
+      {
+        "mukeId": "kraken",
+        "rate": 3
+      },
+      {
+        "mukeId": "captain-blackbeard",
+        "rate": 0.3
+      },
+      {
+        "mukeId": "pirate-pufferfish",
+        "rate": 0.030000000000015348
+      }
+    ]
+  },
+  {
+    "id": "dino",
+    "name": "Dino",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "fossil",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "dino-egg",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "stegosaurus",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "triceratops",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "pterodactyl",
+        "rate": 7
+      },
+      {
+        "mukeId": "raptor",
+        "rate": 17.94
+      },
+      {
+        "mukeId": "brontosaurus",
+        "rate": 3
+      },
+      {
+        "mukeId": "t-rex",
+        "rate": 0.29999999999999716
+      }
+    ]
+  },
+  {
+    "id": "ice-monster",
+    "name": "Ice Monster",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "slime-monster",
+        "rate": 17.9
+      },
+      {
+        "mukeId": "snowball",
+        "rate": 17.9
+      },
+      {
+        "mukeId": "ice-bat",
+        "rate": 17.9
+      },
+      {
+        "mukeId": "snowman",
+        "rate": 17.9
+      },
+      {
+        "mukeId": "frost-wolf",
+        "rate": 7
+      },
+      {
+        "mukeId": "ice-dragon",
+        "rate": 3
+      },
+      {
+        "mukeId": "glacier",
+        "rate": 17.9
+      },
+      {
+        "mukeId": "yeti",
+        "rate": 0.35
+      },
+      {
+        "mukeId": "ice-slime",
+        "rate": 0.05
+      },
+      {
+        "mukeId": "frozen-fossil",
+        "rate": 0.05
+      },
+      {
+        "mukeId": "ice-crab",
+        "rate": 0.05000000000001137
+      }
+    ]
+  },
+  {
+    "id": "bug",
+    "name": "Bug",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "ant",
+        "rate": 17.894
+      },
+      {
+        "mukeId": "bee",
+        "rate": 17.894
+      },
+      {
+        "mukeId": "beetle",
+        "rate": 17.894
+      },
+      {
+        "mukeId": "ladybug",
+        "rate": 17.894
+      },
+      {
+        "mukeId": "caterpillar",
+        "rate": 17.894
+      },
+      {
+        "mukeId": "spider",
+        "rate": 7
+      },
+      {
+        "mukeId": "mantis",
+        "rate": 3
+      },
+      {
+        "mukeId": "butterfly",
+        "rate": 0.5
+      },
+      {
+        "mukeId": "blue-butterfly",
+        "rate": 0.030000000000001137
+      }
+    ]
+  },
+  {
+    "id": "lunch",
+    "name": "Lunch",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "pizza",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "fries",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "burger",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "soup",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "salad",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "taco",
+        "rate": 14.885
+      },
+      {
+        "mukeId": "burrito",
+        "rate": 7
+      },
+      {
+        "mukeId": "sushi",
+        "rate": 3
+      },
+      {
+        "mukeId": "sandwich",
+        "rate": 0.65
+      },
+      {
+        "mukeId": "half-a-sandwich",
+        "rate": 0.03999999999999204
+      }
+    ]
+  },
+  {
+    "id": "dog",
+    "name": "Dog",
+    "cost": 25,
+    "category": "market",
+    "months": null,
+    "items": [
+      {
+        "mukeId": "pug",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "beagle",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "husky",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "corgi",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "poodle",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "dalmatian",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "terrier",
+        "rate": 12.79571429
+      },
+      {
+        "mukeId": "bulldog",
+        "rate": 7
+      },
+      {
+        "mukeId": "golden-retriever",
+        "rate": 3
+      },
+      {
+        "mukeId": "old-english-sheepdog",
+        "rate": 0.4
+      },
+      {
+        "mukeId": "robot-dog",
+        "rate": 0.02999997000000576
+      }
+    ]
+  },
+  {
+    "id": "spooky",
+    "name": "Spooky",
+    "cost": 25,
+    "category": "seasonal",
+    "months": [
+      10
+    ],
+    "items": [
+      {
+        "mukeId": "ghost",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "bat",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "pumpkin",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "skeleton",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "witch",
+        "rate": 7
+      },
+      {
+        "mukeId": "haunted-ghost",
+        "rate": 0.5
+      },
+      {
+        "mukeId": "spooky-moth",
+        "rate": 0.04999999999999716
+      }
+    ]
+  },
+  {
+    "id": "autumn",
+    "name": "Autumn",
+    "cost": 25,
+    "category": "seasonal",
+    "months": [
+      11
+    ],
+    "items": [
+      {
+        "mukeId": "leaf",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "acorn",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "corn",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "apple",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "pie",
+        "rate": 7
+      },
+      {
+        "mukeId": "turkey",
+        "rate": 0.5
+      },
+      {
+        "mukeId": "pumpkin-spice-latte",
+        "rate": 0.04999999999999716
+      }
+    ]
+  },
+  {
+    "id": "blizzard",
+    "name": "Blizzard",
+    "cost": 25,
+    "category": "seasonal",
+    "months": [
+      12,
+      1
+    ],
+    "items": [
+      {
+        "mukeId": "snowflake",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "reindeer",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "gift",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "candy-cane",
+        "rate": 23.1125
+      },
+      {
+        "mukeId": "elf-helper",
+        "rate": 7
+      },
+      {
+        "mukeId": "santa-claus",
+        "rate": 0.5
+      },
+      {
+        "mukeId": "chilly-chameleon",
+        "rate": 0.025
+      },
+      {
+        "mukeId": "peppermint-bark",
+        "rate": 0.024999999999991473
+      }
+    ]
+  },
+  {
+    "id": "mummy-day",
+    "name": "Mummy Day",
+    "cost": 100,
+    "category": "one-day",
+    "months": null,
+    "date": "10-31",
+    "items": [
+      {
+        "mukeId": "spooky-mummy",
+        "rate": 100
+      }
+    ]
+  },
+  {
+    "id": "streak-surprise",
+    "name": "Streak Surprise",
+    "cost": 25,
+    "category": "hidden",
+    "months": null,
+    "streak": 10,
+    "items": [
+      {
+        "mukeId": "streak-star",
+        "rate": 96.95
+      },
+      {
+        "mukeId": "streak-crown",
+        "rate": 3
+      },
+      {
+        "mukeId": "golden-streak",
+        "rate": 0.04999999999999716
+      }
+    ]
+  }
+]

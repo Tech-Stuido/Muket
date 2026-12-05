@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "chick",
+    "name": "Chick",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐥",
+    "packs": [
+      {
+        "packId": "farm-animal",
+        "dropRate": 25
+      }
+    ]
+  },
+  {
+    "id": "duck",
+    "name": "Duck",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🦆",
+    "packs": [
+      {
+        "packId": "farm-animal",
+        "dropRate": 25
+      }
+    ]
+  },
+  {
+    "id": "cow",
+    "name": "Cow",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐄",
+    "packs": [
+      {
+        "packId": "farm-animal",
+        "dropRate": 25
+      }
+    ]
+  },
+  {
+    "id": "pig",
+    "name": "Pig",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐷",
+    "packs": [
+      {
+        "packId": "farm-animal",
+        "dropRate": 25
+      }
+    ]
+  },
+  {
+    "id": "dog",
+    "name": "Dog",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐶",
+    "packs": [
+      {
+        "packId": "pet",
+        "dropRate": 33.33333333
+      }
+    ]
+  },
+  {
+    "id": "cat",
+    "name": "Cat",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐱",
+    "packs": [
+      {
+        "packId": "pet",
+        "dropRate": 33.33333333
+      }
+    ]
+  },
+  {
+    "id": "hamster",
+    "name": "Hamster",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐹",
+    "packs": [
+      {
+        "packId": "pet",
+        "dropRate": 33.333333339999996
+      }
+    ]
+  },
+  {
+    "id": "bear",
+    "name": "Bear",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐻",
+    "packs": [
+      {
+        "packId": "forest-animal",
+        "dropRate": 33.33333333
+      }
+    ]
+  },
+  {
+    "id": "owl",
+    "name": "Owl",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🦉",
+    "packs": [
+      {
+        "packId": "forest-animal",
+        "dropRate": 33.33333333
+      }
+    ]
+  },
+  {
+    "id": "frog",
+    "name": "Frog",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐸",
+    "packs": [
+      {
+        "packId": "forest-animal",
+        "dropRate": 33.333333339999996
+      }
+    ]
+  },
+  {
+    "id": "parrot",
+    "name": "Parrot",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🦜",
+    "packs": [
+      {
+        "packId": "tropical-animal",
+        "dropRate": 50
+      }
+    ]
+  },
+  {
+    "id": "monkey",
+    "name": "Monkey",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐵",
+    "packs": [
+      {
+        "packId": "tropical-animal",
+        "dropRate": 50
+      }
+    ]
+  },
+  {
+    "id": "seal",
+    "name": "Seal",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🦭",
+    "packs": [
+      {
+        "packId": "arctic-animal",
+        "dropRate": 50
+      }
+    ]
+  },
+  {
+    "id": "penguin",
+    "name": "Penguin",
+    "rarity": "Common",
+    "sellPrice": 0,
+    "score": 0,
+    "icon": "🐧",
+    "packs": [
+      {
+        "packId": "arctic-animal",
+        "dropRate": 50
+      }
+    ]
+  },
+  {
+    "id": "planet",
+    "name": "Planet",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🪐",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌙",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⭐",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "☄️",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🚀",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "satellite",
+    "name": "Satellite",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🛰️",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "alien",
+    "name": "Alien",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "👽",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "ufo",
+    "name": "UFO",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🛸",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🔴",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "neptune",
+    "name": "Neptune",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🔵",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 9.9375
+      }
+    ]
+  },
+  {
+    "id": "space-cat",
+    "name": "Space Cat",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐱",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "space-dog",
+    "name": "Space Dog",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐶",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "astronaut",
+    "name": "Astronaut",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🧑‍🚀",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 0.45
+      }
+    ]
+  },
+  {
+    "id": "blue-astronaut",
+    "name": "Blue Astronaut",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🧑‍🚀",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 0.025
+      }
+    ]
+  },
+  {
+    "id": "red-astronaut",
+    "name": "Red Astronaut",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🧑‍🚀",
+    "packs": [
+      {
+        "packId": "space",
+        "dropRate": 0.024999999999991473
+      }
+    ]
+  },
+  {
+    "id": "slime",
+    "name": "Slime",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🟢",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 15.8
+      }
+    ]
+  },
+  {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍄",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 15.8
+      }
+    ]
+  },
+  {
+    "id": "knight",
+    "name": "Knight",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⚔️",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 15.8
+      }
+    ]
+  },
+  {
+    "id": "wizard",
+    "name": "Wizard",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🧙",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 15.8
+      }
+    ]
+  },
+  {
+    "id": "jester",
+    "name": "Jester",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🤡",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 15.8
+      }
+    ]
+  },
+  {
+    "id": "elf",
+    "name": "Elf",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🧝",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐉",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "unicorn",
+    "name": "Unicorn",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🦄",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "queen",
+    "name": "Queen",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "👸",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "king",
+    "name": "King",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🤴",
+    "packs": [
+      {
+        "packId": "medieval",
+        "dropRate": 1
+      }
+    ]
+  },
+  {
+    "id": "rabbit",
+    "name": "Rabbit",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐇",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "teacup",
+    "name": "Teacup",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "☕",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "card",
+    "name": "Card",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🃏",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌹",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "clock",
+    "name": "Clock",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⏰",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "hat",
+    "name": "Hat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🎩",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 13.28333333
+      }
+    ]
+  },
+  {
+    "id": "cheshire-cat",
+    "name": "Cheshire Cat",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "😸",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "duchess",
+    "name": "Duchess",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "👑",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "mad-hatter",
+    "name": "Mad Hatter",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🎩",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "queen-of-hearts",
+    "name": "Queen of Hearts",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "♥️",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "king-of-hearts",
+    "name": "King of Hearts",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🤴",
+    "packs": [
+      {
+        "packId": "wonderland",
+        "dropRate": 0.3000000199999988
+      }
+    ]
+  },
+  {
+    "id": "tiny-bot",
+    "name": "Tiny Bot",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🤖",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "gear-bot",
+    "name": "Gear Bot",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⚙️",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "bolt-bot",
+    "name": "Bolt Bot",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🔩",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "screen-bot",
+    "name": "Screen Bot",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "📺",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "wheel-bot",
+    "name": "Wheel Bot",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🛞",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "laser-bot",
+    "name": "Laser Bot",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🔴",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "power-bot",
+    "name": "Power Bot",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "⚡",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "mega-bot",
+    "name": "Mega Bot",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🤖",
+    "packs": [
+      {
+        "packId": "bot",
+        "dropRate": 0.29999999999999716
+      }
+    ]
+  },
+  {
+    "id": "zebra",
+    "name": "Zebra",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🦓",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "giraffe",
+    "name": "Giraffe",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦒",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "hippo",
+    "name": "Hippo",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦛",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "rhino",
+    "name": "Rhino",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦏",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "meerkat",
+    "name": "Meerkat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐹",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "ostrich",
+    "name": "Ostrich",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐦",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "elephant",
+    "name": "Elephant",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐘",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "cheetah",
+    "name": "Cheetah",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐆",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "panda",
+    "name": "Panda",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐼",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 13.74666667
+      }
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "Lion",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦁",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 0.5
+      }
+    ]
+  },
+  {
+    "id": "rainbow-panda",
+    "name": "Rainbow Panda",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🐼",
+    "packs": [
+      {
+        "packId": "safari",
+        "dropRate": 0.019999980000008577
+      }
+    ]
+  },
+  {
+    "id": "crab",
+    "name": "Crab",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦀",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐟",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "squid",
+    "name": "Squid",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦑",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "jellyfish",
+    "name": "Jellyfish",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🪼",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "octopus",
+    "name": "Octopus",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐙",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "clownfish",
+    "name": "Clownfish",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐠",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐬",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "whale",
+    "name": "Whale",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐋",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "narwhal",
+    "name": "Narwhal",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐋",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "pufferfish",
+    "name": "Pufferfish",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐡",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 11.75714286
+      }
+    ]
+  },
+  {
+    "id": "baby-shark",
+    "name": "Baby Shark",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦈",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 0.35
+      }
+    ]
+  },
+  {
+    "id": "megalodon",
+    "name": "Megalodon",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦈",
+    "packs": [
+      {
+        "packId": "aquatic",
+        "dropRate": 0.34999998000000687
+      }
+    ]
+  },
+  {
+    "id": "toast",
+    "name": "Toast",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍞",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "waffle",
+    "name": "Waffle",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🧇",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥚",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "bacon",
+    "name": "Bacon",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥓",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "pancake",
+    "name": "Pancake",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥞",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "cereal",
+    "name": "Cereal",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥣",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥛",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.85714286
+      }
+    ]
+  },
+  {
+    "id": "muffin",
+    "name": "Muffin",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🧁",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "☕",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "donut",
+    "name": "Donut",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍩",
+    "packs": [
+      {
+        "packId": "breakfast",
+        "dropRate": 11.857142840000009
+      }
+    ]
+  },
+  {
+    "id": "kangaroo",
+    "name": "Kangaroo",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦘",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "koala",
+    "name": "Koala",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐨",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "emu",
+    "name": "Emu",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐦",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "wombat",
+    "name": "Wombat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐻",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "dingo",
+    "name": "Dingo",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "crocodile",
+    "name": "Crocodile",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐊",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "platypus",
+    "name": "Platypus",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦆",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 14.93333333
+      }
+    ]
+  },
+  {
+    "id": "echidna",
+    "name": "Echidna",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🦔",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "sugar-glider",
+    "name": "Sugar Glider",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🐿️",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 0.37
+      }
+    ]
+  },
+  {
+    "id": "teal-platypus",
+    "name": "Teal Platypus",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦆",
+    "packs": [
+      {
+        "packId": "outback",
+        "dropRate": 0.03000002000000279
+      }
+    ]
+  },
+  {
+    "id": "sailor",
+    "name": "Sailor",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⚓",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 16.534
+      }
+    ]
+  },
+  {
+    "id": "treasure",
+    "name": "Treasure",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "💰",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 16.534
+      }
+    ]
+  },
+  {
+    "id": "pirate-hat",
+    "name": "Pirate Hat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🏴‍☠️",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 16.534
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "name": "Map",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🗺️",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 16.534
+      }
+    ]
+  },
+  {
+    "id": "cannon",
+    "name": "Cannon",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "💣",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 16.534
+      }
+    ]
+  },
+  {
+    "id": "pirate-parrot",
+    "name": "Pirate Parrot",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🦜",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "ship",
+    "name": "Ship",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🚢",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "kraken",
+    "name": "Kraken",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐙",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "captain-blackbeard",
+    "name": "Captain Blackbeard",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🏴‍☠️",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 0.3
+      }
+    ]
+  },
+  {
+    "id": "pirate-pufferfish",
+    "name": "Pirate Pufferfish",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🐡",
+    "packs": [
+      {
+        "packId": "pirate",
+        "dropRate": 0.030000000000015348
+      }
+    ]
+  },
+  {
+    "id": "fossil",
+    "name": "Fossil",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦴",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "dino-egg",
+    "name": "Dino Egg",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥚",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "stegosaurus",
+    "name": "Stegosaurus",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦕",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦖",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "pterodactyl",
+    "name": "Pterodactyl",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🦅",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "raptor",
+    "name": "Raptor",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦎",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 17.94
+      }
+    ]
+  },
+  {
+    "id": "brontosaurus",
+    "name": "Brontosaurus",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🦕",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "t-rex",
+    "name": "T-Rex",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦖",
+    "packs": [
+      {
+        "packId": "dino",
+        "dropRate": 0.29999999999999716
+      }
+    ]
+  },
+  {
+    "id": "slime-monster",
+    "name": "Slime Monster",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🟩",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 17.9
+      }
+    ]
+  },
+  {
+    "id": "snowball",
+    "name": "Snowball",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "❄️",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 17.9
+      }
+    ]
+  },
+  {
+    "id": "ice-bat",
+    "name": "Ice Bat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦇",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 17.9
+      }
+    ]
+  },
+  {
+    "id": "snowman",
+    "name": "Snowman",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "⛄",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 17.9
+      }
+    ]
+  },
+  {
+    "id": "frost-wolf",
+    "name": "Frost Wolf",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐺",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "ice-dragon",
+    "name": "Ice Dragon",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐉",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "glacier",
+    "name": "Glacier",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🧊",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 17.9
+      }
+    ]
+  },
+  {
+    "id": "yeti",
+    "name": "Yeti",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "👹",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 0.35
+      }
+    ]
+  },
+  {
+    "id": "ice-slime",
+    "name": "Ice Slime",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🟦",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 0.05
+      }
+    ]
+  },
+  {
+    "id": "frozen-fossil",
+    "name": "Frozen Fossil",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦴",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 0.05
+      }
+    ]
+  },
+  {
+    "id": "ice-crab",
+    "name": "Ice Crab",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦀",
+    "packs": [
+      {
+        "packId": "ice-monster",
+        "dropRate": 0.05000000000001137
+      }
+    ]
+  },
+  {
+    "id": "ant",
+    "name": "Ant",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐜",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 17.894
+      }
+    ]
+  },
+  {
+    "id": "bee",
+    "name": "Bee",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐝",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 17.894
+      }
+    ]
+  },
+  {
+    "id": "beetle",
+    "name": "Beetle",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🪲",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 17.894
+      }
+    ]
+  },
+  {
+    "id": "ladybug",
+    "name": "Ladybug",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐞",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 17.894
+      }
+    ]
+  },
+  {
+    "id": "caterpillar",
+    "name": "Caterpillar",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐛",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 17.894
+      }
+    ]
+  },
+  {
+    "id": "spider",
+    "name": "Spider",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🕷️",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "mantis",
+    "name": "Mantis",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🦗",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦋",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 0.5
+      }
+    ]
+  },
+  {
+    "id": "blue-butterfly",
+    "name": "Blue Butterfly",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦋",
+    "packs": [
+      {
+        "packId": "bug",
+        "dropRate": 0.030000000000001137
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍕",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "fries",
+    "name": "Fries",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍟",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "burger",
+    "name": "Burger",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍔",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "soup",
+    "name": "Soup",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍲",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "salad",
+    "name": "Salad",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🥗",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "taco",
+    "name": "Taco",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌮",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 14.885
+      }
+    ]
+  },
+  {
+    "id": "burrito",
+    "name": "Burrito",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🌯",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "sushi",
+    "name": "Sushi",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🍣",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "sandwich",
+    "name": "Sandwich",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🥪",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 0.65
+      }
+    ]
+  },
+  {
+    "id": "half-a-sandwich",
+    "name": "Half a Sandwich",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🥪",
+    "packs": [
+      {
+        "packId": "lunch",
+        "dropRate": 0.03999999999999204
+      }
+    ]
+  },
+  {
+    "id": "pug",
+    "name": "Pug",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐶",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "beagle",
+    "name": "Beagle",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "husky",
+    "name": "Husky",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐺",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "corgi",
+    "name": "Corgi",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "poodle",
+    "name": "Poodle",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐩",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "dalmatian",
+    "name": "Dalmatian",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐶",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "terrier",
+    "name": "Terrier",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 12.79571429
+      }
+    ]
+  },
+  {
+    "id": "bulldog",
+    "name": "Bulldog",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🐶",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "golden-retriever",
+    "name": "Golden Retriever",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "old-english-sheepdog",
+    "name": "Old English Sheepdog",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🐕",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 0.4
+      }
+    ]
+  },
+  {
+    "id": "robot-dog",
+    "name": "Robot Dog",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🤖",
+    "packs": [
+      {
+        "packId": "dog",
+        "dropRate": 0.02999997000000576
+      }
+    ]
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "👻",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "bat",
+    "name": "Bat",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦇",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🎃",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "skeleton",
+    "name": "Skeleton",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "💀",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🧙",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "haunted-ghost",
+    "name": "Haunted Ghost",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "👻",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 0.5
+      }
+    ]
+  },
+  {
+    "id": "spooky-moth",
+    "name": "Spooky Moth",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦋",
+    "packs": [
+      {
+        "packId": "spooky",
+        "dropRate": 0.04999999999999716
+      }
+    ]
+  },
+  {
+    "id": "leaf",
+    "name": "Leaf",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍁",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "acorn",
+    "name": "Acorn",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌰",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "corn",
+    "name": "Corn",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌽",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍎",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "pie",
+    "name": "Pie",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🥧",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🦃",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 0.5
+      }
+    ]
+  },
+  {
+    "id": "pumpkin-spice-latte",
+    "name": "Pumpkin Spice Latte",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "☕",
+    "packs": [
+      {
+        "packId": "autumn",
+        "dropRate": 0.04999999999999716
+      }
+    ]
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "❄️",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "reindeer",
+    "name": "Reindeer",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🦌",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "gift",
+    "name": "Gift",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🎁",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "candy-cane",
+    "name": "Candy Cane",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🍬",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 23.1125
+      }
+    ]
+  },
+  {
+    "id": "elf-helper",
+    "name": "Elf Helper",
+    "rarity": "Rare",
+    "sellPrice": 20,
+    "score": 10,
+    "icon": "🧝",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 7
+      }
+    ]
+  },
+  {
+    "id": "santa-claus",
+    "name": "Santa Claus",
+    "rarity": "Legendary",
+    "sellPrice": 250,
+    "score": 35,
+    "icon": "🎅",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 0.5
+      }
+    ]
+  },
+  {
+    "id": "chilly-chameleon",
+    "name": "Chilly Chameleon",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🦎",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 0.025
+      }
+    ]
+  },
+  {
+    "id": "peppermint-bark",
+    "name": "Peppermint Bark",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🍫",
+    "packs": [
+      {
+        "packId": "blizzard",
+        "dropRate": 0.024999999999991473
+      }
+    ]
+  },
+  {
+    "id": "spooky-mummy",
+    "name": "Spooky Mummy",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "🧟",
+    "packs": [
+      {
+        "packId": "mummy-day",
+        "dropRate": 100
+      }
+    ]
+  },
+  {
+    "id": "streak-star",
+    "name": "Streak Star",
+    "rarity": "Uncommon",
+    "sellPrice": 5,
+    "score": 5,
+    "icon": "🌟",
+    "packs": [
+      {
+        "packId": "streak-surprise",
+        "dropRate": 96.95
+      }
+    ]
+  },
+  {
+    "id": "streak-crown",
+    "name": "Streak Crown",
+    "rarity": "Epic",
+    "sellPrice": 75,
+    "score": 20,
+    "icon": "👑",
+    "packs": [
+      {
+        "packId": "streak-surprise",
+        "dropRate": 3
+      }
+    ]
+  },
+  {
+    "id": "golden-streak",
+    "name": "Golden Streak",
+    "rarity": "Chroma",
+    "sellPrice": 350,
+    "score": 50,
+    "icon": "⭐",
+    "packs": [
+      {
+        "packId": "streak-surprise",
+        "dropRate": 0.04999999999999716
+      }
+    ]
+  },
+  {
+    "id": "wise-owl",
+    "name": "Wise Owl",
+    "rarity": "Unique",
+    "sellPrice": 400,
+    "score": 30,
+    "icon": "🦉",
+    "packs": []
+  },
+  {
+    "id": "wise-caterpillar",
+    "name": "Wise Caterpillar",
+    "rarity": "Unique",
+    "sellPrice": 400,
+    "score": 30,
+    "icon": "🐛",
+    "packs": []
+  },
+  {
+    "id": "tim-the-alien",
+    "name": "Tim the Alien",
+    "rarity": "Mystical",
+    "sellPrice": 1000,
+    "score": 100,
+    "icon": "👽",
+    "packs": []
+  },
+  {
+    "id": "spooky-ghost",
+    "name": "Spooky Ghost",
+    "rarity": "Mystical",
+    "sellPrice": 1000,
+    "score": 100,
+    "icon": "👻",
+    "packs": []
+  }
+]
