@@ -22,12 +22,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/engine.test.js
-      - run: node --check pages.js && node --check live.js
+      - run: node --test tests/*.test.js
+      - run: node --check pages.js && node --check live.js && node --check boards.js && node --check shared/interactions.js
       - run: |
           mkdir -p _site/shared _site/client/src
-          cp index.html pages.js live.js _site/
-          cp shared/{modes.js,mukes.json,packs.json} _site/shared/
+          cp index.html pages.js live.js boards.js _site/
+          cp shared/{modes.js,interactions.js,mukes.json,packs.json} _site/shared/
           cp client/src/style.css _site/client/src/
       - uses: actions/upload-pages-artifact@v3
         with:
