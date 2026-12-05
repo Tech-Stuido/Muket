@@ -23,9 +23,10 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/engine.test.js
+      - run: node --check pages.js && node --check live.js
       - run: |
           mkdir -p _site/shared _site/client/src
-          cp index.html pages.js _site/
+          cp index.html pages.js live.js _site/
           cp shared/{modes.js,mukes.json,packs.json} _site/shared/
           cp client/src/style.css _site/client/src/
       - uses: actions/upload-pages-artifact@v3
